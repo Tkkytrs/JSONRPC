@@ -1,7 +1,7 @@
 
 # JSON-RPC Multi-Chain Library (TBL Native Edition)
 
-A fully asynchronous, error-safe, multi-chain JSON-RPC interface built for TeleBotLang (TBL) environments.
+A fully asynchronous, error-safe, multi-chain JSON-RPC interface built for (TBL) environments.
 It uses the native global HTTP and Bot objects directly — no imports, no dependencies, no file I/O.
 
 ---
